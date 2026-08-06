@@ -1,0 +1,334 @@
+/* ---------- Main Background ---------- */
+
+.stApp{
+
+background:linear-gradient(
+135deg,
+#F8FBFF 0%,
+#EEF6FF 40%,
+#FDFEFF 100%
+);
+
+}
+
+/* ---------- Main Title ---------- */
+
+h1 {
+    color: #1E3A5F;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* ---------- Subtitle ---------- */
+
+div[data-testid="stMarkdownContainer"] {
+    color: #34495E;
+}
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"] {
+    background: #FFFFFF;
+    border-right: 1px solid #E6EEF8;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label {
+    color: #2C3E50 !important;
+}
+
+/* ---------- Buttons ---------- */
+
+.stButton > button {
+
+    width: 100%;
+
+    border-radius: 14px;
+
+    background: linear-gradient(90deg,#60A5FA,#3B82F6);
+
+    color: white;
+
+    border: none;
+
+    transition: 0.3s;
+
+    font-weight: 600;
+}
+
+.stButton > button:hover{
+
+    transform: translateY(-2px);
+
+    box-shadow:0px 8px 18px rgba(59,130,246,.25);
+
+}
+
+/* ---------- Chat Input ---------- */
+
+div[data-testid="stChatInput"]{
+
+    border-radius:30px;
+
+}
+
+/* ===========================
+   Chat Container
+=========================== */
+
+.main .block-container{
+
+    max-width: 1300px;
+
+    padding-top: 2rem;
+
+    padding-bottom: 2rem;
+
+}
+
+[data-testid="stChatMessage"]{
+
+    background: white;
+
+    border-radius:20px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
+    border:1px solid #EEF2F7;
+
+}
+/* ===========================
+   Dashboard Cards
+=========================== */
+
+[data-testid="metric-container"]{
+
+    background: white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    margin-bottom:18px;
+
+    border:1px solid #E8EEF8;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    transition:0.3s;
+
+}
+
+[data-testid="metric-container"]:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 28px rgba(59,130,246,.18);
+
+}
+
+[data-testid="metric-container"] label{
+
+    color:#6B7280 !important;
+
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"]{
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#FFFFFF;
+
+    border-right:1px solid #E5EAF3;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:#2C3E50 !important;
+
+}
+
+section[data-testid="stSidebar"]{
+
+    box-shadow:4px 0px 18px rgba(0,0,0,.05);
+
+}
+
+/* ===========================
+   Chat Bubbles
+=========================== */
+
+[data-testid="stChatMessage"]{
+
+    border-radius:24px;
+
+    border:none;
+
+    background:white;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    transition:0.3s;
+
+}
+
+[data-testid="stChatMessage"]:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0px 10px 25px rgba(0,0,0,.08);
+
+}
+
+[data-testid="stChatMessageAvatarUser"]{
+
+    background:#4F8EF7;
+
+}
+
+[data-testid="stChatMessageAvatarAssistant"]{
+
+    background:#6FCF97;
+
+}
+
+/* ===========================
+Dashboard Card
+=========================== */
+
+.dashboard-card{
+
+background:white;
+
+padding:20px;
+
+border-radius:18px;
+
+margin-bottom:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+transition:.3s;
+
+border:1px solid #EDF2F7;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 20px 40px rgba(59,130,246,.18);
+
+}
+
+.dashboard-card h4{
+
+margin:0;
+
+color:#64748B;
+
+font-size:16px;
+
+}
+
+.dashboard-card h2{
+
+margin-top:10px;
+
+font-size:34px;
+
+color:#2563EB;
+
+}
+
+/* ============================
+   Custom Chat Bubbles
+============================ */
+
+.user-bubble{
+
+background:#4F8EF7;
+
+color:white;
+
+padding:14px 18px;
+
+border-radius:22px 22px 6px 22px;
+
+max-width:75%;
+
+margin-left:auto;
+
+margin-bottom:15px;
+
+box-shadow:0 10px 25px rgba(79,142,247,.25);
+
+animation:fadeIn .35s ease;
+
+}
+
+.assistant-bubble{
+
+background:white;
+
+color:#2C3E50;
+
+padding:14px 18px;
+
+border-radius:22px 22px 22px 6px;
+
+max-width:75%;
+
+margin-right:auto;
+
+margin-bottom:15px;
+
+border:1px solid #E8EEF8;
+
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+animation:fadeIn .35s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(15px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0px);
+
+}
+
+}

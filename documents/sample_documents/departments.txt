@@ -1,0 +1,47 @@
+AI Campus Assistant University
+Academic Departments and Programmes
+
+The university offers degree programmes through the following academic departments.
+
+Department of Software Engineering
+
+Programmes:
+1. Bachelor of Science in Software Engineering (BSSE)
+2. Master of Science in Software Engineering (MSSE)
+
+The Software Engineering department focuses on software development, software design, programming, testing, databases, and  software project management.
+
+Department of Computer Science
+
+Programmes:
+1. Bachelor of Science in Computer Science (BSCS)
+2. Master of Science in Computer Science (MSCS)
+
+The Computer Science department focuses on programming, algorithms, artificial intelligence, machine learning, data science, and computer systems.
+
+Department of Business Administration
+
+Programmes:
+1. Bachelor of Business Administration (BBA)
+2. Master of Business Administration (MBA)
+
+The Business Administration department focuses on management, marketing, finance, entrepreneurship, and business strategy.
+
+Department of Information Technology
+
+Programmes:
+1. Bachelor of Science in Information Technology (BSIT)
+2. Master of Science in Information Technology (MSIT)
+
+The Information Technology department focuses on information systems, networking, cybersecurity, cloud computing, and IT infrastructure.
+
+Department of Electrical Engineering
+
+Programmes:
+1. Bachelor of Science in Electrical Engineering (BSEE)
+
+The Electrical Engineering department focuses on electronics, electrical systems, communication systems, and engineering technology.
+
+Important Note
+
+Programme availability may change each academic year. Students should check the latest university announcements for current programme offerings.
