@@ -23,7 +23,7 @@ The application uses **Retrieval-Augmented Generation (RAG)** to answer student 
 
 ## 📸 Application Preview
 
-![AI Campus Assistant](assets/ss/ai_campus_assistant.png)
+![AI Campus Assistant](assets/screenshot/ai_campus_assistant.png)
 
 # 🛠 Technologies Used
 
