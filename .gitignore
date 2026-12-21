@@ -3,3 +3,4 @@
 __pycache__/
 *.pyc
 database/chroma_db/
+/chroma_db/
